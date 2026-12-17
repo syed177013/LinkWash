@@ -2,6 +2,9 @@
 
 An Android app that cleans tracking junk off links before you share them.
 
+
+  <img src="resources/demo.jpeg" alt="Example" width="150">
+
 You share a link to LinkWash, it strips the trackers, and the normal share sheet pops back up with the clean version. Pick WhatsApp or whatever you were going to use anyway. One extra tap, Boom, Trackers gone and you continue sharing it wherever you intended.
 
 The motivator was me getting tired from my Instagram profile popping up when i share reels or profiles to someone. more so on my alt accounts  
